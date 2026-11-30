@@ -12,5 +12,7 @@ After making any changes, click apply then attempt to restart the device to chec
 If devices are restarted without clicking apply, any changes made will be discarded. you must apply changes. 
 
 CPU core usage graphs show Interrupts per logical processor and are system wide. Selecting a USB controller does not only show that controllers interrupts in the usage graphs, it shows all device interrupts for each CPU. 
+As an example, find your usb controller that your mouse is connected to. Set the cpu affinity to a single cpu (cpu 2). Restart the usb controller or reboot your pc. After reboot, open Interrupt Warden and select the same usb controller.
+You should see the cpu 2 graph highlighted. Move your mouse in a circe for a period of time and see if the number exposed for the cpu 2 graph goes up by a good amount. If so, that means the mouse interrupts are being sent to cpu 2. 
 
 After all changes have been applied, restart pc. 
