@@ -7,3 +7,8 @@ Run the batch file as administrator. The batch file will launch the powershell s
 Create a backup of settings before changing anything so if you ever want to go back to default settings, the program has a reference to go back to. 
 
 Program tells you which usb controllers are direct to cpu and which controllers go through the chipset to the cpu. 
+
+After making any changes, click apply then attempt to restart the device to check if changes have applied correctly. Device restart depends on device and may not always restart correctly. 
+If devices are restarted without clicking apply, any changes made will be discarded. you must apply changes. 
+
+After all changes have been applied, restart pc. 
