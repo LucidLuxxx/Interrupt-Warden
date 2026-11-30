@@ -11,4 +11,6 @@ Program tells you which usb controllers are direct to cpu and which controllers 
 After making any changes, click apply then attempt to restart the device to check if changes have applied correctly. Device restart depends on device and may not always restart correctly. 
 If devices are restarted without clicking apply, any changes made will be discarded. you must apply changes. 
 
+CPU core usage graphs show Interrupts per logical processor and are system wide. Selecting a USB controller does not only show that controllers interrupts in the usage graphs, it shows all device interrupts for each CPU. 
+
 After all changes have been applied, restart pc. 
