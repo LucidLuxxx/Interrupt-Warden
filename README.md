@@ -2,7 +2,7 @@
 
 All in one Interrupt tool. 
 
-Run the batch file as administrator. The batch file will launch the powershell script. 
+Download the program executable from the "Releases" section or compile the script to an executable yourself by running the Build.bat file as administrator.  
 
 Create a backup of settings before changing anything so if you ever want to go back to default settings, the program has a reference to go back to. 
 
