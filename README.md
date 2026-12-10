@@ -2,8 +2,15 @@
 
 All in one Interrupt tool. 
 
-Download the program executable from the "Releases" section or download the source code and compile the script to an executable yourself by running the Build.bat file as administrator. 
-It's always safer and smarter to inspect the source code and compile it yourself instead of trusting a random executable isn't malicous. But both options are available.
+To download the pre-compiled executable:
+<img width="1919" height="1079" alt="Precompiled Executable" src="https://github.com/user-attachments/assets/d3c9a4f8-9f31-474e-80b8-6502cc911154" />
+** If you trust random people online to not have malicous code in a pre-compiled executable, feel free to download the executable. 
+
+To download the source code and compile yourself:
+<img width="1919" height="1078" alt="Source Code" src="https://github.com/user-attachments/assets/795c3957-afce-484c-b31f-689d96d86664" />
+** I would always recommend downloading the source code from any repository and running the source code through Claude or any Ai tool to inspect it for anything malicious. Run "Build.bat" as administrator to compile the source code into a .exe file.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Create a backup of settings before changing anything so if you ever want to go back to default settings, the program has a reference to go back to. 
 
