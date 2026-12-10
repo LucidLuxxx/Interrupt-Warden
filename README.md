@@ -6,6 +6,7 @@ If you trust random people online to not have malicous code in a pre-compiled ex
 <img width="1916" height="966" alt="Pre-Compiled Executable" src="https://github.com/user-attachments/assets/f4628ad6-02ca-4927-882b-b528d097bfea" />
 
 To play it safe, download the source code and inspect it yourself or with Claude, then compile it yourself by running "Build.bat" as administrator. 
+<img width="1917" height="969" alt="Source Code" src="https://github.com/user-attachments/assets/05e6bd56-5b1d-430b-a465-3ee325cc6904" />
 
 
 
