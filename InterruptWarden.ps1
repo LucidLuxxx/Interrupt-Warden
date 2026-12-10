@@ -1568,7 +1568,7 @@ $script:scanTimer.Add_Tick({
   </Window.Resources>
 
   <Grid Margin="18">
-    <Grid.ColumnDefinitions><ColumnDefinition Width="340"/><ColumnDefinition Width="16"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+    <Grid.ColumnDefinitions><ColumnDefinition Width="340" MinWidth="240" MaxWidth="1000"/><ColumnDefinition Width="16"/><ColumnDefinition Width="*" MinWidth="420"/></Grid.ColumnDefinitions>
     <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
 
     <!-- drift banner -->
@@ -1603,7 +1603,7 @@ $script:scanTimer.Add_Tick({
             <Grid Margin="2,5">
               <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
               <StackPanel>
-                <TextBlock Text="{Binding DisplayName}" TextTrimming="CharacterEllipsis" FontWeight="SemiBold"/>
+                <TextBlock Text="{Binding DisplayName}" ToolTip="{Binding DisplayName}" TextTrimming="CharacterEllipsis" FontWeight="SemiBold"/>
                 <StackPanel Orientation="Horizontal">
                   <StackPanel.Style><Style TargetType="StackPanel">
                     <Style.Triggers><MultiDataTrigger>
@@ -1647,6 +1647,21 @@ $script:scanTimer.Add_Tick({
         </StackPanel>
       </Grid>
     </Border>
+
+    <!-- drag to resize the device list -->
+    <GridSplitter Grid.Row="1" Grid.Column="1" Width="16" HorizontalAlignment="Center" VerticalAlignment="Stretch"
+                  ResizeDirection="Columns" ResizeBehavior="PreviousAndNext" ShowsPreview="False" Cursor="SizeWE"
+                  Background="Transparent" Focusable="False" ToolTip="Drag to resize the device list">
+      <GridSplitter.Template><ControlTemplate TargetType="GridSplitter">
+        <Border Background="Transparent">
+          <Border x:Name="grip" Width="3" CornerRadius="2" HorizontalAlignment="Center" Margin="0,8" Background="#2E333F"/>
+        </Border>
+        <ControlTemplate.Triggers>
+          <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="grip" Property="Background" Value="#6366F1"/></Trigger>
+          <Trigger Property="IsDragging" Value="True"><Setter TargetName="grip" Property="Background" Value="#6366F1"/></Trigger>
+        </ControlTemplate.Triggers>
+      </ControlTemplate></GridSplitter.Template>
+    </GridSplitter>
 
     <!-- details -->
     <ScrollViewer Grid.Row="1" Grid.Column="2" VerticalScrollBarVisibility="Auto">
