@@ -3,11 +3,11 @@
 All in one Interrupt tool. 
 
 To download the pre-compiled executable:
-<img width="1919" height="1079" alt="Precompiled Executable" src="https://github.com/user-attachments/assets/d3c9a4f8-9f31-474e-80b8-6502cc911154" />
+
 ** If you trust random people online to not have malicous code in a pre-compiled executable, feel free to download the executable. 
 
 To download the source code and compile yourself:
-<img width="1919" height="1078" alt="Source Code" src="https://github.com/user-attachments/assets/795c3957-afce-484c-b31f-689d96d86664" />
+
 ** I would always recommend downloading the source code from any repository and running the source code through Claude or any Ai tool to inspect it for anything malicious. Run "Build.bat" as administrator to compile the source code into a .exe file.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
